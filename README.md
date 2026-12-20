@@ -180,3 +180,4 @@ Local examples are provided in `backend/.env.example` and `frontend/.env.example
 ## License
 
 No license is currently specified. Contact the repository owner before redistributing or reusing this project.
+
