@@ -5,6 +5,7 @@ export function useTheme() {
     return localStorage.getItem('meditrack_theme') === 'dark'
   })
 
+
   useEffect(() => {
     const root = document.documentElement
     if (darkMode) {
@@ -14,6 +15,7 @@ export function useTheme() {
       root.classList.remove('dark')
       localStorage.setItem('meditrack_theme', 'light')
     }
+    
   }, [darkMode])
 
   const toggle = () => setDarkMode((d) => !d)
